@@ -12,7 +12,7 @@ import { getAllProducts } from "@/lib/products";
 
 const title = "Our Products";
 const description =
-  "Products built by Asauvia, from live and completed platforms to apps in development: ShinyCloths, VidyaSphere, Curato, Transglobe / Track4u and more, plus custom products built to order. Schedule a meeting with the sales team for pricing and details.";
+  "Products built by Asauvia, from live and completed platforms to apps in development: ShinyCloths, VidyaSphere, Transglobe / Track4u and more, plus custom products built to order. Schedule a meeting with the sales team for pricing and details.";
 
 export const metadata: Metadata = pageMetadata({ path: "/products", title, description });
 
