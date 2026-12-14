@@ -1528,4 +1528,727 @@ export const posts: PostInput[] = [
       }
     ]
   },
+  {
+    "slug": "shinycloths-laundry-booking-management",
+    "title": "How Can a Laundry Business Run Bookings, Wash Bays and Billing in One Place? ShinyCloths",
+    "description": "ShinyCloths is a laundry management and booking platform with wash-bay scheduling, service packages, point of sale, billing and memberships.",
+    "summary": "ShinyCloths is a digital management and booking platform for laundry businesses and automated commercial wash facilities. It covers customer bookings, wash-bay scheduling, service packages, point of sale, billing and membership plans in one system.",
+    "date": "2026-12-14",
+    "tag": "Laundry software",
+    "topic": "Products",
+    "hashtags": [
+      "#ShinyCloths",
+      "#LaundryBusiness",
+      "#BookingSoftware",
+      "#POS",
+      "#WashBay",
+      "#Memberships"
+    ],
+    "keyTakeaways": [
+      "Bookings, wash-bay schedules and billing sit in one system instead of separate tools.",
+      "Service packages let a business define what it sells and at what price.",
+      "Point-of-sale and billing cover walk-in customers as well as online bookings.",
+      "Membership plans support repeat customers."
+    ],
+    "body": [
+      {
+        "type": "p",
+        "text": "A laundry business has several jobs running at once: taking bookings, deciding which wash bay is free, selling services at the counter and billing customers. When each lives in a different tool, the owner ends up reconciling them by hand. ShinyCloths, built by Asauvia, puts those jobs in one platform."
+      },
+      {
+        "type": "h2",
+        "text": "Who is ShinyCloths for?"
+      },
+      {
+        "type": "p",
+        "text": "It is aimed at laundry businesses and automated commercial wash facilities that want to take bookings and run daily service operations from one place."
+      },
+      {
+        "type": "h2",
+        "text": "What does it cover?"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Customer bookings, so customers can reserve a service.",
+          "Wash-bay scheduling, so staff can see which bay is used and when.",
+          "Service-package management, to define the services and packages on offer.",
+          "Point-of-sale operations for customers who pay at the counter.",
+          "Billing for each order or visit.",
+          "Membership plans for customers who return often."
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Why keep these in one system?"
+      },
+      {
+        "type": "p",
+        "text": "A booking only helps if the wash bay schedule reflects it, and a bill only helps if it matches what was booked. When both sit in one platform, the schedule, the sale and the bill refer to the same record, which cuts the manual matching that separate tools leave behind."
+      },
+      {
+        "type": "h2",
+        "text": "Where does it stand today?"
+      },
+      {
+        "type": "p",
+        "text": "ShinyCloths is a completed product. It replaces the earlier SoftCloud Wash listing on the Asauvia site. Request a meeting with the sales team for a walkthrough and pricing."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "What is ShinyCloths?",
+        "answer": "ShinyCloths is a management and booking platform for laundry businesses and automated commercial wash facilities, built by Asauvia."
+      },
+      {
+        "question": "Does ShinyCloths support memberships?",
+        "answer": "Yes. Membership plans are part of the platform, alongside bookings, wash-bay scheduling, service packages, point of sale and billing."
+      },
+      {
+        "question": "How do I get pricing for ShinyCloths?",
+        "answer": "Pricing is shared on a call with the Asauvia sales team. You can request a meeting from the ShinyCloths page on asauvia.com."
+      }
+    ],
+    "relatedService": "web-mobile-applications"
+  },
+  {
+    "slug": "vidyasphere-school-college-erp",
+    "title": "What Does a School or College ERP Need to Cover? VidyaSphere",
+    "description": "VidyaSphere is a school and college ERP with admissions, attendance, online fee collection, grading and parent and administrator portals.",
+    "summary": "VidyaSphere is an ERP platform for schools and colleges that manages core academic and administrative work: admissions, student attendance, online fee collection and grading, with dedicated portals for parents and administrators.",
+    "date": "2026-12-13",
+    "tag": "Education software",
+    "topic": "Products",
+    "hashtags": [
+      "#VidyaSphere",
+      "#SchoolERP",
+      "#CollegeERP",
+      "#EdTech",
+      "#FeeCollection",
+      "#Attendance"
+    ],
+    "keyTakeaways": [
+      "Admissions, attendance, fees and grades share one record of each student.",
+      "Parents get their own portal for institutional information.",
+      "Administrators manage the institution from a dedicated portal.",
+      "Online fee collection removes counter queues and paper receipts."
+    ],
+    "body": [
+      {
+        "type": "p",
+        "text": "A school or college runs on a handful of repeating tasks: admitting students, marking attendance, collecting fees and recording grades. When each task has its own register or spreadsheet, the same student appears in four places. VidyaSphere, built by Asauvia, is an ERP that brings those workflows together."
+      },
+      {
+        "type": "h2",
+        "text": "What does VidyaSphere manage?"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Admission management, from application to enrolment.",
+          "Student attendance.",
+          "Online fee collection.",
+          "Grading and academic records."
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Who uses it?"
+      },
+      {
+        "type": "p",
+        "text": "Administrators use their own portal to manage institutional information. Parents use a separate portal to see and manage information about their child. Keeping the two apart means each group sees what it needs."
+      },
+      {
+        "type": "h2",
+        "text": "Why an ERP instead of separate tools?"
+      },
+      {
+        "type": "p",
+        "text": "Fees depend on admissions, attendance feeds academic records, and parents ask about all of it. A single system keeps those answers consistent, because they come from the same student record."
+      },
+      {
+        "type": "h2",
+        "text": "Where does it stand today?"
+      },
+      {
+        "type": "p",
+        "text": "VidyaSphere is listed as a completed product. Request a meeting with the sales team for a walkthrough and pricing."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "What is VidyaSphere?",
+        "answer": "VidyaSphere is a school and college ERP built by Asauvia. It covers admissions, attendance, online fee collection, grading and academic records."
+      },
+      {
+        "question": "Does VidyaSphere have a parent portal?",
+        "answer": "Yes. It includes a dedicated parent portal and a separate administrator portal."
+      },
+      {
+        "question": "Can fees be paid online through VidyaSphere?",
+        "answer": "Yes. Online fee collection is part of the platform."
+      }
+    ],
+    "relatedService": "custom-software-development"
+  },
+  {
+    "slug": "onlinemyntra-social-commerce-reselling-us",
+    "title": "What Is Social Commerce and Reselling for the US Market? OnlineMyntra",
+    "description": "OnlineMyntra is a social-commerce and reselling marketplace for the US market, with creator storefronts, AI-assisted cataloging and inventory sync.",
+    "summary": "OnlineMyntra is a curated social-commerce and reselling marketplace tailored for the US market. It is designed around product discovery and creator-led storefronts, with AI-assisted product cataloging and inventory synchronization for sellers.",
+    "date": "2026-12-12",
+    "tag": "E-commerce software",
+    "topic": "Products",
+    "hashtags": [
+      "#OnlineMyntra",
+      "#SocialCommerce",
+      "#Reselling",
+      "#USMarket",
+      "#CreatorEconomy",
+      "#AICataloging"
+    ],
+    "keyTakeaways": [
+      "Social commerce lets creators run their own storefronts inside a shared marketplace.",
+      "AI-assisted cataloging helps sellers prepare listings faster.",
+      "Inventory synchronization keeps listed stock in line with what is available.",
+      "The platform is in development and aimed at the US market."
+    ],
+    "body": [
+      {
+        "type": "p",
+        "text": "In social commerce, people discover products through creators and curators and buy from storefronts those creators run. Reselling adds sellers who list items they source. OnlineMyntra, built by Asauvia, is a marketplace for that model, aimed at the US market."
+      },
+      {
+        "type": "h2",
+        "text": "What is OnlineMyntra designed to do?"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Support product discovery for shoppers.",
+          "Give creators and resellers their own storefronts.",
+          "Use AI to help catalog products.",
+          "Synchronize inventory so listings match stock."
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Why cataloging and inventory?"
+      },
+      {
+        "type": "p",
+        "text": "Two chores slow down small sellers: writing and organizing listings, and keeping stock counts right across channels. AI-assisted cataloging and inventory synchronization are aimed at both, so sellers spend less time on upkeep."
+      },
+      {
+        "type": "h2",
+        "text": "Where does it stand today?"
+      },
+      {
+        "type": "p",
+        "text": "OnlineMyntra is in development. Details and availability are shared on a call with the sales team."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "What is OnlineMyntra?",
+        "answer": "OnlineMyntra is a curated social-commerce and reselling marketplace for the US market, built by Asauvia."
+      },
+      {
+        "question": "Is OnlineMyntra live?",
+        "answer": "It is in development. Ask the sales team for the current status before you plan around it."
+      },
+      {
+        "question": "What does AI-assisted cataloging do?",
+        "answer": "It helps sellers organize and prepare product listings, so they spend less time entering product details by hand."
+      }
+    ],
+    "relatedService": "ai-software-development"
+  },
+  {
+    "slug": "ourseller-used-electronics-buyback-app",
+    "title": "How Could an App Buy and Sell Used Electronics? OurSeller",
+    "description": "OurSeller is a planned re-commerce app for buying, selling and trading pre-owned electronics, intended for the Google Play Store.",
+    "summary": "OurSeller is a planned re-commerce marketplace in the style of Cashify, focused on buying, selling and trading pre-owned electronics and devices, and intended for deployment on the Google Play Store.",
+    "date": "2026-12-11",
+    "tag": "Mobile apps",
+    "topic": "Products",
+    "hashtags": [
+      "#OurSeller",
+      "#ReCommerce",
+      "#UsedElectronics",
+      "#Buyback",
+      "#AndroidApp",
+      "#GooglePlay"
+    ],
+    "keyTakeaways": [
+      "OurSeller is planned, not yet released.",
+      "It focuses on pre-owned phones and other electronics.",
+      "Users would be able to list, buy or trade devices.",
+      "It is intended for the Google Play Store."
+    ],
+    "body": [
+      {
+        "type": "p",
+        "text": "People upgrade phones and gadgets often, and the old device usually ends up in a drawer or sold to a stranger. Re-commerce platforms give that device a second market. OurSeller, planned by Asauvia, is a re-commerce marketplace in the style of Cashify."
+      },
+      {
+        "type": "h2",
+        "text": "What will OurSeller do?"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Let users list used devices for sale.",
+          "Let users buy pre-owned electronics.",
+          "Support trading devices in.",
+          "Be released as an Android app on the Google Play Store."
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "What is planned versus built?"
+      },
+      {
+        "type": "p",
+        "text": "OurSeller is at the planning stage. This post describes the intent of the product, not shipped features. Talk to the sales team if you want to know what is scoped."
+      },
+      {
+        "type": "h2",
+        "text": "Where does it stand today?"
+      },
+      {
+        "type": "p",
+        "text": "OurSeller is planned. Nothing here should be read as a released feature."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "What is OurSeller?",
+        "answer": "OurSeller is a planned buyback and re-commerce app for pre-owned electronics, from Asauvia."
+      },
+      {
+        "question": "Is OurSeller available now?",
+        "answer": "No. It is planned and intended for deployment on the Google Play Store."
+      },
+      {
+        "question": "Is OurSeller the same as Cashify?",
+        "answer": "No. It is a separate product with a similar idea: a marketplace for buying, selling and trading used devices."
+      }
+    ],
+    "relatedService": "web-mobile-applications"
+  },
+  {
+    "slug": "buddhdhigivi-edtech-coaching-app",
+    "title": "What Would a Coaching and Test-Preparation App Include? Buddhdhigivi",
+    "description": "Buddhdhigivi is a planned EdTech app for learning, practice tests and live or recorded classes, in the style of Physics Wallah and Unacademy.",
+    "summary": "Buddhdhigivi is a planned online learning and test-preparation app modeled after services such as Physics Wallah and Unacademy. It aims to bring learning resources, practice and assessment, and live or recorded classes into one application.",
+    "date": "2026-12-10",
+    "tag": "Education software",
+    "topic": "Products",
+    "hashtags": [
+      "#Buddhdhigivi",
+      "#EdTech",
+      "#TestPreparation",
+      "#OnlineClasses",
+      "#CoachingApp",
+      "#Learning"
+    ],
+    "keyTakeaways": [
+      "Buddhdhigivi is planned and not yet released.",
+      "It targets students preparing for exams and the educators who teach them.",
+      "Learning resources, practice and live or recorded classes sit in one app.",
+      "The model follows Physics Wallah and Unacademy."
+    ],
+    "body": [
+      {
+        "type": "p",
+        "text": "Students preparing for exams juggle video lessons, notes, practice sets and live classes, often across different apps. Buddhdhigivi, planned by Asauvia, aims to put them in one place for students and educators."
+      },
+      {
+        "type": "h2",
+        "text": "What is planned?"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Learning resources for students.",
+          "Practice and assessment workflows.",
+          "Live or recorded classes.",
+          "A single application used by students and educators."
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Why one app?"
+      },
+      {
+        "type": "p",
+        "text": "A student who studies in one place and practises in another loses track of progress. Keeping classes, material and tests together makes it easier to follow what has been covered."
+      },
+      {
+        "type": "h2",
+        "text": "Where does it stand today?"
+      },
+      {
+        "type": "p",
+        "text": "Buddhdhigivi is planned. This post describes intent, not released features."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "What is Buddhdhigivi?",
+        "answer": "Buddhdhigivi is a planned EdTech and coaching app from Asauvia, modeled after services like Physics Wallah and Unacademy."
+      },
+      {
+        "question": "Does Buddhdhigivi offer live classes?",
+        "answer": "Live or recorded classes are part of the plan. The app is not yet released."
+      },
+      {
+        "question": "Can a coaching institute use it?",
+        "answer": "The app is intended for students and educators. Talk to the sales team about what fits your institute."
+      }
+    ],
+    "relatedService": "web-mobile-applications"
+  },
+  {
+    "slug": "cuddleship-social-dating-app",
+    "title": "What Goes Into Building a Social and Dating App? Cuddleship",
+    "description": "Cuddleship is a mobile social-networking and dating app in active development by Asauvia, built around social discovery and connections.",
+    "summary": "Cuddleship is a mobile social-networking and matchmaking app that Asauvia is building now. It is designed around social discovery and dating-oriented connections, giving users a dedicated space to connect and interact.",
+    "date": "2026-12-09",
+    "tag": "Mobile apps",
+    "topic": "Products",
+    "hashtags": [
+      "#Cuddleship",
+      "#DatingApp",
+      "#SocialApp",
+      "#MobileApp",
+      "#Matchmaking",
+      "#SocialDiscovery"
+    ],
+    "keyTakeaways": [
+      "Cuddleship is in active development.",
+      "It is a mobile app for social discovery and dating-oriented connections.",
+      "It aims to give users one dedicated space to connect and interact."
+    ],
+    "body": [
+      {
+        "type": "p",
+        "text": "Social and dating apps live or die on how easily people can find each other and start a conversation. Cuddleship, a mobile app Asauvia is building, is designed around social discovery and dating-oriented connections."
+      },
+      {
+        "type": "h2",
+        "text": "What is Cuddleship for?"
+      },
+      {
+        "type": "p",
+        "text": "Cuddleship gives users a dedicated space to discover other people, connect and interact. Its focus is social discovery and matchmaking."
+      },
+      {
+        "type": "h2",
+        "text": "Why build it as a mobile app?"
+      },
+      {
+        "type": "p",
+        "text": "Social and dating products depend on quick, frequent use, so a mobile app suits them well. It is being built as a mobile application."
+      },
+      {
+        "type": "h2",
+        "text": "Where does it stand today?"
+      },
+      {
+        "type": "p",
+        "text": "Cuddleship is in active development. Features and release timing are not final."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "What is Cuddleship?",
+        "answer": "Cuddleship is a social and dating app in active development at Asauvia."
+      },
+      {
+        "question": "Is Cuddleship released?",
+        "answer": "Not yet. It is under active development."
+      },
+      {
+        "question": "Can Asauvia build a social app for me?",
+        "answer": "Yes. Asauvia builds mobile products to order. Request a meeting to scope yours."
+      }
+    ],
+    "relatedService": "web-mobile-applications"
+  },
+  {
+    "slug": "surksha-qr-medical-animal-tagging",
+    "title": "How Can a QR Tag Keep Emergency Medical and Pet Details Within Reach? Surksha",
+    "description": "Surksha is a planned QR-code and digital-tagging app that stores emergency medical contacts and animal identification records.",
+    "summary": "Surksha is a planned QR-code and digital-tagging app that keeps essential identification and contact information accessible. It is intended to store emergency medical contact details and animal identification records, retrievable through a digital tag.",
+    "date": "2026-12-08",
+    "tag": "Mobile apps",
+    "topic": "Products",
+    "hashtags": [
+      "#Surksha",
+      "#QRCode",
+      "#EmergencyInfo",
+      "#PetTag",
+      "#DigitalTag",
+      "#Safety"
+    ],
+    "keyTakeaways": [
+      "Surksha is planned and not yet released.",
+      "A QR tag gives quick access to information when it is needed.",
+      "It is intended for emergency medical contacts and animal identification records."
+    ],
+    "body": [
+      {
+        "type": "p",
+        "text": "In an emergency, the people nearby usually do not know who to call or what medical details matter. The same goes for a lost pet. Surksha, planned by Asauvia, is a QR-code and digital-tag app meant to keep that information within reach."
+      },
+      {
+        "type": "h2",
+        "text": "What is Surksha planned to store?"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Emergency medical contact details.",
+          "Animal identification records.",
+          "Essential identification and contact information, retrieved through a digital tag."
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "How does a tag help?"
+      },
+      {
+        "type": "p",
+        "text": "A tag carries a code that can be scanned to bring up the stored details. Whoever finds a person or a pet can reach the right contact without hunting for information."
+      },
+      {
+        "type": "h2",
+        "text": "Where does it stand today?"
+      },
+      {
+        "type": "p",
+        "text": "Surksha is planned. This post describes intent, not released features."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "What is Surksha?",
+        "answer": "Surksha is a planned QR-code and digital-tagging app from Asauvia for medical and animal identification information."
+      },
+      {
+        "question": "Is Surksha available?",
+        "answer": "No. It is planned."
+      },
+      {
+        "question": "What can be stored on a Surksha tag?",
+        "answer": "It is intended to hold emergency medical contact details and animal identification records."
+      }
+    ],
+    "relatedService": "web-mobile-applications"
+  },
+  {
+    "slug": "grahchaall-astrology-horoscope-app",
+    "title": "What Should an Astrology and Horoscope App Offer? GrahChaall",
+    "description": "GrahChaall is a planned astrology app with daily horoscopes, chakra information and Rashifal consultations in one app.",
+    "summary": "GrahChaall is a planned astrology app offering daily horoscope content, chakra-related information and Rashifal consultations. It is intended to bring these features together in a single digital experience.",
+    "date": "2026-12-07",
+    "tag": "Mobile apps",
+    "topic": "Products",
+    "hashtags": [
+      "#GrahChaall",
+      "#Astrology",
+      "#Horoscope",
+      "#Rashifal",
+      "#Chakra",
+      "#MobileApp"
+    ],
+    "keyTakeaways": [
+      "GrahChaall is planned and not yet released.",
+      "It combines daily horoscope content, chakra information and Rashifal consultations.",
+      "The aim is one place for astrology content and consultations."
+    ],
+    "body": [
+      {
+        "type": "p",
+        "text": "People who follow astrology check a daily horoscope, read about chakras and sometimes book a consultation, often in different apps. GrahChaall, planned by Asauvia, aims to bring them into one experience."
+      },
+      {
+        "type": "h2",
+        "text": "What is planned?"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Daily horoscope content.",
+          "Chakra-related information.",
+          "Rashifal consultations."
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Why combine them?"
+      },
+      {
+        "type": "p",
+        "text": "A reader who finds a horoscope interesting may want to ask a question. Keeping content and consultation together lets the reader do both without switching apps."
+      },
+      {
+        "type": "h2",
+        "text": "Where does it stand today?"
+      },
+      {
+        "type": "p",
+        "text": "GrahChaall is planned. This post describes intent, not released features."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "What is GrahChaall?",
+        "answer": "GrahChaall is a planned astrology app from Asauvia, covering daily horoscopes, chakra information and Rashifal consultations."
+      },
+      {
+        "question": "Is GrahChaall live?",
+        "answer": "No. It is planned."
+      },
+      {
+        "question": "Does GrahChaall offer consultations?",
+        "answer": "Rashifal consultations are part of the plan."
+      }
+    ],
+    "relatedService": "web-mobile-applications"
+  },
+  {
+    "slug": "gamebannk-play-zone-app",
+    "title": "What Is a Play Zone App? GameBannk",
+    "description": "GameBannk is a mobile gaming and entertainment hub in active development by Asauvia, bringing games and entertainment together in one app.",
+    "summary": "GameBannk is an interactive mobile gaming and entertainment hub that Asauvia is building now. It is intended to bring games and entertainment experiences together in one place, with an emphasis on user engagement.",
+    "date": "2026-12-06",
+    "tag": "Mobile apps",
+    "topic": "Products",
+    "hashtags": [
+      "#GameBannk",
+      "#MobileGaming",
+      "#PlayZone",
+      "#Entertainment",
+      "#GameApp",
+      "#MobileApp"
+    ],
+    "keyTakeaways": [
+      "GameBannk is in active development.",
+      "It collects games and entertainment in one mobile app.",
+      "Interactive engagement is the focus."
+    ],
+    "body": [
+      {
+        "type": "p",
+        "text": "Players tend to install a separate app for every game. GameBannk, a mobile app Asauvia is building, takes the opposite approach: a play zone that puts games and entertainment in one place."
+      },
+      {
+        "type": "h2",
+        "text": "What is GameBannk for?"
+      },
+      {
+        "type": "p",
+        "text": "GameBannk is meant to be a single home for games and entertainment on mobile, with an emphasis on keeping users engaged and interacting."
+      },
+      {
+        "type": "h2",
+        "text": "Where does it stand today?"
+      },
+      {
+        "type": "p",
+        "text": "GameBannk is in active development. Features and release timing are not final."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "What is GameBannk?",
+        "answer": "GameBannk is a mobile gaming and entertainment hub in active development at Asauvia."
+      },
+      {
+        "question": "Is GameBannk released?",
+        "answer": "Not yet. It is under active development."
+      },
+      {
+        "question": "Does Asauvia build games?",
+        "answer": "Asauvia builds mobile and web products to order. Request a meeting to scope a game or entertainment app."
+      }
+    ],
+    "relatedService": "web-mobile-applications"
+  },
+  {
+    "slug": "transglobe-track4u-fleet-telematics",
+    "title": "How Do Taxi, Shuttle and Fleet Tracking Fit in One Platform? Transglobe / Track4u",
+    "description": "Transglobe / Track4u is a live mobility and fleet-telematics platform for taxi rides, shuttles, and corporate freight and vehicle tracking.",
+    "summary": "Transglobe / Track4u is a live, multi-modal mobility and fleet-telematics platform. It supports on-demand taxi rides, fixed-route shuttle services, and corporate freight or internal-vehicle tracking, with operational visibility across passenger mobility and fleet movement.",
+    "date": "2026-12-05",
+    "tag": "Fleet software",
+    "topic": "Products",
+    "hashtags": [
+      "#Transglobe",
+      "#Track4u",
+      "#FleetTelematics",
+      "#VehicleTracking",
+      "#Mobility",
+      "#Shuttle"
+    ],
+    "keyTakeaways": [
+      "Transglobe / Track4u is live.",
+      "It supports taxis, fixed-route shuttles and corporate vehicle tracking.",
+      "One platform gives visibility across passenger mobility and fleet movement."
+    ],
+    "body": [
+      {
+        "type": "p",
+        "text": "Moving people and moving goods look different on the ground, but both need to know where vehicles are and what they are doing. Transglobe / Track4u, built by Asauvia, is a live platform that handles several of those transport workflows together."
+      },
+      {
+        "type": "h2",
+        "text": "What does it support?"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "On-demand taxi rides.",
+          "Fixed-route shuttle services.",
+          "Corporate freight tracking.",
+          "Internal-vehicle tracking for companies."
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Why one platform?"
+      },
+      {
+        "type": "p",
+        "text": "Operators who run passenger services and also track their own fleet would otherwise need separate systems. A single platform gives them one view of vehicle movement across those workflows."
+      },
+      {
+        "type": "h2",
+        "text": "Where does it stand today?"
+      },
+      {
+        "type": "p",
+        "text": "Transglobe / Track4u is live. Request a meeting with the sales team for a demonstration and pricing."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "What is Transglobe / Track4u?",
+        "answer": "It is a live mobility and fleet-telematics platform from Asauvia for taxi rides, shuttles and vehicle tracking."
+      },
+      {
+        "question": "Is it live?",
+        "answer": "Yes. It is live."
+      },
+      {
+        "question": "Can it track company vehicles?",
+        "answer": "Yes. It supports corporate freight and internal-vehicle tracking."
+      }
+    ],
+    "relatedService": "custom-software-development"
+  },
 ];

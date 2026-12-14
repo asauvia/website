@@ -2,7 +2,7 @@ import { z } from "zod";
 import raw from "@/data/products.json";
 
 // Status labels must stay honest: "Live" only once a prospect can actually use the product.
-export const PRODUCT_STATUSES = ["Completed", "Live", "Beta", "In development", "Custom build"] as const;
+export const PRODUCT_STATUSES = ["Completed", "Live", "Beta", "In development", "Planned", "Custom build"] as const;
 
 const productSchema = z.object({
   slug: z.string().regex(/^[a-z0-9-]+$/, "slug must be lowercase letters, numbers and hyphens"),

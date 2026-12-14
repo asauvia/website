@@ -8,6 +8,10 @@ import { navigation } from "@/data/navigation";
 import company from "@/data/company";
 import { websiteMailto } from "@/lib/utils";
 
+// Legal links sit in the bottom bar, so the link columns stay on one row.
+const footerGroups = navigation.footerGroups.filter((group) => group.title !== "Legal");
+const legalLinks = navigation.footerGroups.find((group) => group.title === "Legal")?.items ?? [];
+
 export function Footer() {
   const year = new Date().getFullYear();
 
@@ -19,8 +23,8 @@ export function Footer() {
 
       <Container className="relative z-10">
         <div className="py-16 lg:py-24">
-          <div className="grid grid-cols-2 gap-12 md:grid-cols-4 lg:grid-cols-8 lg:gap-8">
-            <div className="col-span-2">
+          <div className="grid grid-cols-2 gap-12 md:grid-cols-4 lg:grid-cols-[1.3fr_2fr_1.15fr_0.9fr_0.9fr] lg:gap-8">
+            <div className="col-span-2 lg:col-span-1">
               <Link href="/" aria-label={`${company.brandName}, home`} className="mb-6 inline-flex items-center gap-3 text-[1.925rem] text-foreground">
                 <Image src="/logo-mark.png" alt="" width={128} height={105} sizes="40px" className="h-8 w-auto" />
                 <Wordmark />
@@ -48,8 +52,8 @@ export function Footer() {
               </div>
             </div>
 
-            {navigation.footerGroups.map((group) => (
-              <div key={group.title} className={group.wide ? "col-span-2 lg:col-span-3" : undefined}>
+            {footerGroups.map((group) => (
+              <div key={group.title} className={group.wide ? "col-span-2 lg:col-span-1" : undefined}>
                 <h3 className="mb-6 text-sm font-medium">{group.title}</h3>
                 <ul className={group.wide ? "grid grid-cols-2 gap-x-8 gap-y-4" : "space-y-4"}>
                   {group.items.map((item) => (
@@ -69,9 +73,20 @@ export function Footer() {
         </div>
 
         <div className="flex flex-col items-center justify-between gap-4 border-t border-foreground/10 py-8 md:flex-row">
-          <p className="text-sm text-muted-foreground">
-            © {year} {company.brandName}. All rights reserved.
-          </p>
+          <div className="flex flex-col items-center gap-3 md:flex-row md:gap-6">
+            <p className="text-sm text-muted-foreground">
+              © {year} {company.brandName}. All rights reserved.
+            </p>
+            <ul className="flex gap-5">
+              {legalLinks.map((item) => (
+                <li key={item.href}>
+                  <Link href={item.href} className="text-sm text-muted-foreground transition-colors hover:text-foreground">
+                    {item.label}
+                  </Link>
+                </li>
+              ))}
+            </ul>
+          </div>
           <span className="flex items-center gap-2 text-sm text-muted-foreground">
             <span className="h-2 w-2 rounded-full bg-signal" />
             Working India Standard Time, ahead of the US, UK and Europe

@@ -2,6 +2,9 @@ import { navItemSchema, type NavItem } from "@/lib/validators";
 import { serviceCatalog } from "@/data/service-catalog";
 import { getAllProducts } from "@/lib/products";
 
+// Footer lists only the top products so the column stays short. Every product is still under "All products".
+const FOOTER_PRODUCTS = ["transglobe-track4u", "shinycloths", "vidyasphere", "onlinemyntra", "custom-project"];
+
 const primaryNav: NavItem[] = [
   { label: "Services", href: "/services" },
   { label: "Products", href: "/products" },
@@ -26,7 +29,9 @@ const footerGroups: { title: string; items: NavItem[]; wide?: boolean }[] = [
   {
     title: "Products",
     items: [
-      ...getAllProducts().map((product) => ({ label: product.name, href: `/products/${product.slug}` })),
+      ...getAllProducts()
+        .filter((product) => FOOTER_PRODUCTS.includes(product.slug))
+        .map((product) => ({ label: product.name, href: `/products/${product.slug}` })),
       { label: "All products", href: "/products" },
     ],
   },

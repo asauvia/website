@@ -6,6 +6,7 @@ const dotClass: Record<Product["status"], string> = {
   Live: "bg-signal",
   Beta: "bg-current/50",
   "In development": "bg-current/50",
+  Planned: "bg-current/50",
   "Custom build": "bg-current/50",
 };
 

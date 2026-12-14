@@ -1,34 +1,155 @@
 [
   {
-    "slug": "softcloud-wash",
-    "name": "SoftCloud Wash",
-    "category": "Laundry booking portal",
+    "slug": "shinycloths",
+    "name": "ShinyCloths",
+    "category": "Laundry management & booking",
     "status": "Completed",
-    "summary": "An online portal where customers book clothes washing and pickup from a phone or laptop, choose their services, and follow each order until the clothes are back with them.",
-    "metaDescription": "SoftCloud Wash is an online portal for booking clothes washing and pickup. Schedule a meeting with Asauvia's sales team for pricing and details.",
+    "summary": "A digital management and booking platform for laundry businesses and automated commercial wash facilities, covering bookings, wash-bay scheduling, billing and memberships.",
+    "metaDescription": "ShinyCloths is a laundry management and booking platform with wash-bay scheduling, POS, billing and memberships. Schedule a meeting for pricing.",
     "highlights": [
-      "Customers book a pickup and delivery slot online",
-      "Services and prices set out clearly for each type of garment",
-      "Order status updates from pickup to return",
-      "An admin view for staff to manage bookings and routes"
+      "Customer bookings for laundry and wash services",
+      "Wash-bay scheduling for automated commercial facilities",
+      "Service-package management",
+      "Point-of-sale operations and billing",
+      "Membership plans for repeat customers"
     ],
-    "idealFor": "Laundry and dry-cleaning businesses that want to take bookings online"
+    "idealFor": "Laundry businesses and automated commercial wash facilities"
   },
   {
-    "slug": "curato",
-    "name": "Curato",
-    "category": "Multi-vendor commerce platform",
+    "slug": "vidyasphere",
+    "name": "VidyaSphere",
+    "category": "School & college ERP",
     "status": "Completed",
-    "summary": "A commerce platform for running a multi-vendor online store in India. Vendors, resellers, cash-on-delivery and online orders, courier shipping and payouts sit in one system.",
-    "metaDescription": "Curato is a multi-vendor commerce platform with cash on delivery, reseller links, Delhivery shipping and payouts. Book a meeting for pricing.",
+    "summary": "An ERP platform for schools and colleges that manages admissions, student attendance, online fee collection and grading, with dedicated parent and administrator portals.",
+    "metaDescription": "VidyaSphere is a school and college ERP with admissions, attendance, online fees, grading and parent portals. Schedule a meeting for pricing.",
     "highlights": [
-      "Checkout with cash on delivery or online payment through PayU or Cashfree",
-      "Vendor onboarding, product listings, orders and payouts",
-      "Reseller storefronts with markup pricing and tracked referral links",
-      "Delhivery shipping, courier labels and parcel tracking",
-      "Operator controls for commissions, banners, settings and support tickets"
+      "Admission management",
+      "Student attendance",
+      "Online fee collection",
+      "Grading and academic records",
+      "Dedicated parent and administrator portals"
     ],
-    "idealFor": "Operators running a store with several vendors or a reseller programme"
+    "idealFor": "Schools and colleges that want one system for academic and administrative work"
+  },
+  {
+    "slug": "onlinemyntra",
+    "name": "OnlineMyntra",
+    "category": "Social commerce & reselling",
+    "status": "In development",
+    "summary": "A curated social-commerce and reselling marketplace for the US market, with creator-led storefronts, AI-assisted product cataloging and inventory synchronization.",
+    "metaDescription": "OnlineMyntra is a social-commerce and reselling marketplace for the US market with AI-assisted cataloging. Schedule a meeting for details.",
+    "highlights": [
+      "Product discovery for shoppers",
+      "Creator-led storefronts",
+      "AI-assisted product cataloging",
+      "Inventory synchronization to keep stock accurate",
+      "Tools for sellers to organize listings and manage stock"
+    ],
+    "idealFor": "Sellers and creators who want to run a reselling storefront in the US market"
+  },
+  {
+    "slug": "ourseller",
+    "name": "OurSeller",
+    "category": "Re-commerce / buyback app",
+    "status": "Planned",
+    "summary": "A planned re-commerce marketplace for buying, selling and trading pre-owned electronics and devices, intended for release on the Google Play Store.",
+    "metaDescription": "OurSeller is a planned buyback and re-commerce app for pre-owned electronics, intended for the Google Play Store. Schedule a meeting for details.",
+    "highlights": [
+      "Listing pre-owned devices for sale",
+      "Buying used electronics through a digital channel",
+      "Trading in devices",
+      "Intended for deployment on the Google Play Store"
+    ],
+    "idealFor": "Teams planning a marketplace for used phones and electronics"
+  },
+  {
+    "slug": "buddhdhigivi",
+    "name": "Buddhdhigivi",
+    "category": "EdTech & coaching app",
+    "status": "Planned",
+    "summary": "A planned online learning and test-preparation platform in the style of Physics Wallah and Unacademy, bringing learning resources, practice and live or recorded classes into one app.",
+    "metaDescription": "Buddhdhigivi is a planned EdTech and coaching app with learning resources, practice tests and live or recorded classes. Schedule a meeting.",
+    "highlights": [
+      "Learning resources for students",
+      "Practice and assessment workflows",
+      "Live or recorded classes",
+      "One application for students and educators"
+    ],
+    "idealFor": "Coaching institutes and educators who want their own learning app"
+  },
+  {
+    "slug": "cuddleship",
+    "name": "Cuddleship",
+    "category": "Social & dating app",
+    "status": "In development",
+    "summary": "A mobile social-networking and matchmaking app in active development, built around social discovery and dating-oriented connections.",
+    "metaDescription": "Cuddleship is a social and dating app in active development, built around social discovery and matchmaking. Schedule a meeting for details.",
+    "highlights": [
+      "Social discovery between users",
+      "Dating-oriented connections",
+      "A dedicated space for users to connect and interact",
+      "Built as a mobile application"
+    ],
+    "idealFor": "Teams building a social or matchmaking product"
+  },
+  {
+    "slug": "surksha",
+    "name": "Surksha",
+    "category": "Medical & animal tagging app",
+    "status": "Planned",
+    "summary": "A planned QR-code and digital-tagging app that keeps emergency medical contact details and animal identification records one scan away.",
+    "metaDescription": "Surksha is a planned QR and digital-tagging app for emergency medical contacts and animal identification records. Schedule a meeting for details.",
+    "highlights": [
+      "QR-code and digital tags",
+      "Emergency medical contact details",
+      "Animal identification records",
+      "Information retrieved through a digital tag"
+    ],
+    "idealFor": "People, pet owners and organizations who want identification details readily available"
+  },
+  {
+    "slug": "grahchaall",
+    "name": "GrahChaall",
+    "category": "Astrology & horoscope app",
+    "status": "Planned",
+    "summary": "A planned astrology app offering daily horoscope content, chakra-related information and Rashifal consultations in one digital experience.",
+    "metaDescription": "GrahChaall is a planned astrology app with daily horoscopes, chakra information and Rashifal consultations. Schedule a meeting for details.",
+    "highlights": [
+      "Daily horoscope content",
+      "Chakra-related information",
+      "Rashifal consultations",
+      "All astrology features in one app"
+    ],
+    "idealFor": "Astrologers and publishers who want a single app for readings and consultations"
+  },
+  {
+    "slug": "gamebannk",
+    "name": "GameBannk",
+    "category": "Play zone app",
+    "status": "In development",
+    "summary": "An interactive mobile gaming and entertainment hub in active development, bringing games and entertainment experiences together in one place.",
+    "metaDescription": "GameBannk is a mobile gaming and entertainment hub in active development. Schedule a meeting with Asauvia's sales team for details.",
+    "highlights": [
+      "Games and entertainment in one place",
+      "Interactive user engagement",
+      "Built as a mobile application"
+    ],
+    "idealFor": "Teams building a games or entertainment app"
+  },
+  {
+    "slug": "transglobe-track4u",
+    "name": "Transglobe / Track4u",
+    "category": "Mobility & fleet telematics",
+    "status": "Live",
+    "summary": "A live, multi-modal mobility and fleet-telematics platform for on-demand taxi rides, fixed-route shuttles, and corporate freight or internal-vehicle tracking.",
+    "metaDescription": "Transglobe / Track4u is a live mobility and fleet-telematics platform for taxis, shuttles and vehicle tracking. Schedule a meeting for pricing.",
+    "highlights": [
+      "On-demand taxi rides",
+      "Fixed-route shuttle services",
+      "Corporate freight and internal-vehicle tracking",
+      "Operational visibility across passenger mobility and fleet movement"
+    ],
+    "idealFor": "Transport operators and companies that track their own vehicles"
   },
   {
     "slug": "custom-project",

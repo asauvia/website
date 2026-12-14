@@ -21,7 +21,7 @@ export function ProductsSection() {
           label="Our products"
           title="Completed projects,"
           titleMuted="priced on a short call."
-          description="Products Asauvia has built and taken to completion. Open one for its details, or request a meeting for pricing."
+          description="Products Asauvia has built or is building. Open one for its details, or request a meeting for pricing."
         />
 
         <ul className="mt-16 lg:mt-24">
